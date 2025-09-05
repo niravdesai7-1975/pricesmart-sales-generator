@@ -1,0 +1,109 @@
+month,product_category,units_sold,revenue,is_soup_season
+1,Beverages,1119.0,4323.5,False
+1,Broths,2685.0,7216.47,True
+1,Chunky Soups,3300.0,10405.92,True
+1,Condensed Soups,3434.0,4476.67,True
+1,Frozen Foods,942.0,2710.07,False
+1,Organic,919.0,3117.9,False
+1,Pasta Sauces,1228.0,3632.82,False
+1,Snacks,1196.0,2906.02,False
+1,Soups,5566.0,11418.36,True
+2,Beverages,1033.0,4005.33,False
+2,Broths,2350.0,6334.29,True
+2,Chunky Soups,3159.0,10006.3,True
+2,Condensed Soups,3121.0,4065.04,True
+2,Frozen Foods,798.0,2331.44,False
+2,Organic,872.0,2974.82,False
+2,Pasta Sauces,1169.0,3462.19,False
+2,Snacks,1014.0,2460.38,False
+2,Soups,4651.0,9540.52,True
+3,Beverages,1338.0,5156.25,False
+3,Broths,1373.0,3677.62,False
+3,Chunky Soups,1755.0,5546.9,False
+3,Condensed Soups,1847.0,2394.93,False
+3,Frozen Foods,921.0,2700.87,False
+3,Organic,862.0,2932.78,False
+3,Pasta Sauces,1262.0,3738.19,False
+3,Snacks,1316.0,3196.23,False
+3,Soups,2737.0,5587.61,False
+4,Beverages,1236.0,4803.860000000001,False
+4,Broths,1274.0,3418.25,False
+4,Chunky Soups,1619.0,5121.63,False
+4,Condensed Soups,1822.0,2386.41,False
+4,Frozen Foods,798.0,2326.69,False
+4,Organic,789.0,2689.38,False
+4,Pasta Sauces,1199.0,3586.05,False
+4,Snacks,1178.0,2849.82,False
+4,Soups,2618.0,5391.83,False
+5,Beverages,1321.0,5159.900000000001,False
+5,Broths,1398.0,3766.2799999999997,False
+5,Chunky Soups,1783.0,5612.4,False
+5,Condensed Soups,1920.0,2507.2,False
+5,Frozen Foods,913.0,2667.08,False
+5,Organic,924.0,3129.6,False
+5,Pasta Sauces,1325.0,3944.9500000000003,False
+5,Snacks,1264.0,3067.45,False
+5,Soups,2769.0,5706.91,False
+6,Beverages,1689.0,6542.91,False
+6,Broths,684.0,1827.34,False
+6,Chunky Soups,965.0,3031.7000000000003,False
+6,Condensed Soups,922.0,1213.21,False
+6,Frozen Foods,867.0,2534.1800000000003,False
+6,Organic,857.0,2895.28,False
+6,Pasta Sauces,1204.0,3551.2000000000003,False
+6,Snacks,1750.0,4217.56,False
+6,Soups,1398.0,2853.06,False
+7,Beverages,1742.0,6768.54,False
+7,Broths,708.0,1908.05,False
+7,Chunky Soups,959.0,3037.79,False
+7,Condensed Soups,984.0,1289.25,False
+7,Frozen Foods,919.0,2684.65,False
+7,Organic,867.0,2926.38,False
+7,Pasta Sauces,1284.0,3842.89,False
+7,Snacks,1782.0,4325.05,False
+7,Soups,1450.0,2991.4,False
+8,Beverages,1742.0,6791.21,False
+8,Broths,744.0,2000.81,False
+8,Chunky Soups,1037.0,3258.38,False
+8,Condensed Soups,938.0,1222.24,False
+8,Frozen Foods,888.0,2590.7000000000003,False
+8,Organic,975.0,3319.9700000000003,False
+8,Pasta Sauces,1311.0,3888.62,False
+8,Snacks,1842.0,4473.7,False
+8,Soups,1480.0,3018.9900000000002,False
+9,Beverages,1259.0,4924.55,False
+9,Broths,1409.0,3783.71,False
+9,Chunky Soups,1766.0,5599.38,False
+9,Condensed Soups,1848.0,2406.39,False
+9,Frozen Foods,800.0,2345.98,False
+9,Organic,915.0,3103.6,False
+9,Pasta Sauces,1326.0,3935.09,False
+9,Snacks,1262.0,3055.5,False
+9,Soups,2672.0,5497.51,False
+10,Beverages,1261.0,4903.56,False
+10,Broths,1302.0,3491.38,False
+10,Chunky Soups,1686.0,5336.2,False
+10,Condensed Soups,1802.0,2342.28,False
+10,Frozen Foods,919.0,2681.78,False
+10,Organic,889.0,3019.96,False
+10,Pasta Sauces,1243.0,3705.05,False
+10,Snacks,1247.0,3018.66,False
+10,Soups,2735.0,5607.3,False
+11,Beverages,1640.0,6392.84,False
+11,Broths,3657.0,9809.64,True
+11,Chunky Soups,4791.0,15069.17,True
+11,Condensed Soups,4760.0,6225.76,True
+11,Frozen Foods,1357.0,3942.9900000000002,False
+11,Organic,1299.0,4412.12,False
+11,Pasta Sauces,1847.0,5478.89,False
+11,Snacks,1623.0,3918.83,False
+11,Soups,7377.0,15152.28,True
+12,Beverages,1573.0,6099.7300000000005,False
+12,Broths,3652.0,9869.7,True
+12,Chunky Soups,4916.0,15470.25,True
+12,Condensed Soups,4996.0,6503.4,True
+12,Frozen Foods,1396.0,4088.6800000000003,False
+12,Organic,1336.0,4558.54,False
+12,Pasta Sauces,1780.0,5293.6,False
+12,Snacks,1650.0,3997.26,False
+12,Soups,7696.0,15897.1,True

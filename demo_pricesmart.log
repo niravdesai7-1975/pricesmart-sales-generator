@@ -1,0 +1,115 @@
+
+  You can now view your Streamlit app in your browser.
+
+  Local URL: http://localhost:8511
+  Network URL: http://192.168.4.115:8511
+
+  For better performance, install the Watchdog module:
+
+  $ xcode-select --install
+  $ pip install watchdog
+            
+[31m──[0m[31m────────────────────────[0m[31m [0m[1;31mTraceback [0m[1;2;31m(most recent call last)[0m[31m [0m[31m─────────────────────────[0m[31m──[0m
+[31m [0m [2m/Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/site-packages/stre[0m [31m [0m
+[31m [0m [2mamlit/runtime/scriptrunner/[0m[1mexec_code.py[0m:128 in exec_func_with_error_handling         [31m [0m
+[31m [0m                                                                                      [31m [0m
+[31m [0m [2m/Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/site-packages/stre[0m [31m [0m
+[31m [0m [2mamlit/runtime/scriptrunner/[0m[1mscript_runner.py[0m:669 in code_to_exec                      [31m [0m
+[31m [0m                                                                                      [31m [0m
+[31m [0m [2m/Users/niravdesai/sagemaker-endpoint-tool/[0m[1mretail_sales_demo_app.py[0m:1480 in <module>  [31m [0m
+[31m [0m                                                                                      [31m [0m
+[31m [0m   [2m1477 [0m[2;33m│   [0m[33m"""[0m)                                                                      [31m [0m
+[31m [0m   [2m1478 [0m                                                                              [31m [0m
+[31m [0m   [2m1479 [0m[94mif[0m [91m__name__[0m == [33m"[0m[33m__main__[0m[33m"[0m:                                                    [31m [0m
+[31m [0m [31m❱ [0m1480 [2m│   [0m[1;4mmain()[0m                                                                    [31m [0m
+[31m [0m   [2m1481 [0m                                                                              [31m [0m
+[31m [0m                                                                                      [31m [0m
+[31m [0m [2m/Users/niravdesai/sagemaker-endpoint-tool/[0m[1mretail_sales_demo_app.py[0m:543 in main       [31m [0m
+[31m [0m                                                                                      [31m [0m
+[31m [0m   [2m 540 [0m[2m│   │   [0mshow_analytics()                                                      [31m [0m
+[31m [0m   [2m 541 [0m[2m│   [0m                                                                          [31m [0m
+[31m [0m   [2m 542 [0m[2m│   [0m[94mwith[0m tab3:                                                                [31m [0m
+[31m [0m [31m❱ [0m 543 [2m│   │   [0m[1;4mshow_predictions_demo()[0m                                               [31m [0m
+[31m [0m   [2m 544 [0m[2m│   [0m                                                                          [31m [0m
+[31m [0m   [2m 545 [0m[2m│   [0m[94mwith[0m tab4:                                                                [31m [0m
+[31m [0m   [2m 546 [0m[2m│   │   [0mshow_export_options()                                                 [31m [0m
+[31m [0m                                                                                      [31m [0m
+[31m [0m [2m/Users/niravdesai/sagemaker-endpoint-tool/[0m[1mretail_sales_demo_app.py[0m:920 in            [31m [0m
+[31m [0m show_predictions_demo                                                                [31m [0m
+[31m [0m                                                                                      [31m [0m
+[31m [0m   [2m 917 [0m[2m│   │   │   [0mdatasets = {}                                                     [31m [0m
+[31m [0m   [2m 918 [0m[2m│   │   │   [0m                                                                  [31m [0m
+[31m [0m   [2m 919 [0m[2m│   │   │   [0m[2m# 1. Daily Sales Prediction[0m                                       [31m [0m
+[31m [0m [31m❱ [0m 920 [2m│   │   │   [0mdaily_sales = [1;4mdf_clean.groupby([[0m[1;4;33m'[0m[1;4;33mdate[0m[1;4;33m'[0m[1;4m, [0m[1;4;33m'[0m[1;4;33mstore_id[0m[1;4;33m'[0m[1;4m]).agg({[0m        [31m [0m
+[31m [0m   [2m 921 [0m[2m│   │   │   │   [0m[1;4;33m'[0m[1;4;33munits_sold[0m[1;4;33m'[0m[1;4m: [0m[1;4;33m'[0m[1;4;33msum[0m[1;4;33m'[0m[1;4m,[0m                                          [31m [0m
+[31m [0m   [2m 922 [0m[2m│   │   │   │   [0m[1;4;33m'[0m[1;4;33mrevenue[0m[1;4;33m'[0m[1;4m: [0m[1;4;33m'[0m[1;4;33msum[0m[1;4;33m'[0m[1;4m,[0m                                             [31m [0m
+[31m [0m   [2m 923 [0m[2m│   │   │   │   [0m[1;4;33m'[0m[1;4;33mis_promotion[0m[1;4;33m'[0m[1;4m: [0m[1;4;33m'[0m[1;4;33many[0m[1;4;33m'[0m[1;4m,[0m                                        [31m [0m
+[31m [0m                                                                                      [31m [0m
+[31m [0m [2m/Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/site-packages/pand[0m [31m [0m
+[31m [0m [2mas/core/groupby/[0m[1mgeneric.py[0m:1432 in aggregate                                         [31m [0m
+[31m [0m                                                                                      [31m [0m
+[31m [0m   [2m1429 [0m[2m│   │   │   [0mkwargs[[33m"[0m[33mengine_kwargs[0m[33m"[0m] = engine_kwargs                           [31m [0m
+[31m [0m   [2m1430 [0m[2m│   │   [0m                                                                      [31m [0m
+[31m [0m   [2m1431 [0m[2m│   │   [0mop = GroupByApply([96mself[0m, func, args=args, kwargs=kwargs)               [31m [0m
+[31m [0m [31m❱ [0m1432 [2m│   │   [0mresult = [1;4mop.agg()[0m                                                     [31m [0m
+[31m [0m   [2m1433 [0m[2m│   │   [0m[94mif[0m [95mnot[0m is_dict_like(func) [95mand[0m result [95mis[0m [95mnot[0m [94mNone[0m:                     [31m [0m
+[31m [0m   [2m1434 [0m[2m│   │   │   [0m[2m# GH #52849[0m                                                       [31m [0m
+[31m [0m   [2m1435 [0m[2m│   │   │   [0m[94mif[0m [95mnot[0m [96mself[0m.as_index [95mand[0m is_list_like(func):                      [31m [0m
+[31m [0m                                                                                      [31m [0m
+[31m [0m [2m/Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/site-packages/pand[0m [31m [0m
+[31m [0m [2mas/core/[0m[1mapply.py[0m:190 in agg                                                          [31m [0m
+[31m [0m                                                                                      [31m [0m
+[31m [0m   [2m 187 [0m[2m│   │   │   [0m[94mreturn[0m [96mself[0m.apply_str()                                           [31m [0m
+[31m [0m   [2m 188 [0m[2m│   │   [0m                                                                      [31m [0m
+[31m [0m   [2m 189 [0m[2m│   │   [0m[94mif[0m is_dict_like(func):                                                [31m [0m
+[31m [0m [31m❱ [0m 190 [2m│   │   │   [0m[94mreturn[0m [1;4;96mself[0m[1;4m.agg_dict_like()[0m                                       [31m [0m
+[31m [0m   [2m 191 [0m[2m│   │   [0m[94melif[0m is_list_like(func):                                              [31m [0m
+[31m [0m   [2m 192 [0m[2m│   │   │   [0m[2m# we require a list, but not a 'str'[0m                              [31m [0m
+[31m [0m   [2m 193 [0m[2m│   │   │   [0m[94mreturn[0m [96mself[0m.agg_list_like()                                       [31m [0m
+[31m [0m                                                                                      [31m [0m
+[31m [0m [2m/Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/site-packages/pand[0m [31m [0m
+[31m [0m [2mas/core/[0m[1mapply.py[0m:423 in agg_dict_like                                                [31m [0m
+[31m [0m                                                                                      [31m [0m
+[31m [0m   [2m 420 [0m[2;33m│   │   [0m[33m-------[0m                                                               [31m [0m
+[31m [0m   [2m 421 [0m[2;33m│   │   [0m[33mResult of aggregation.[0m                                                [31m [0m
+[31m [0m   [2m 422 [0m[2;33m│   │   [0m[33m"""[0m                                                                   [31m [0m
+[31m [0m [31m❱ [0m 423 [2m│   │   [0m[94mreturn[0m [1;4;96mself[0m[1;4m.agg_or_apply_dict_like(op_name=[0m[1;4;33m"[0m[1;4;33magg[0m[1;4;33m"[0m[1;4m)[0m                     [31m [0m
+[31m [0m   [2m 424 [0m[2m│   [0m                                                                          [31m [0m
+[31m [0m   [2m 425 [0m[2m│   [0m[94mdef[0m[90m [0m[92mcompute_dict_like[0m(                                                    [31m [0m
+[31m [0m   [2m 426 [0m[2m│   │   [0m[96mself[0m,                                                                 [31m [0m
+[31m [0m                                                                                      [31m [0m
+[31m [0m [2m/Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/site-packages/pand[0m [31m [0m
+[31m [0m [2mas/core/[0m[1mapply.py[0m:1603 in agg_or_apply_dict_like                                      [31m [0m
+[31m [0m                                                                                      [31m [0m
+[31m [0m   [2m1600 [0m[2m│   │   [0m[94mwith[0m com.temp_setattr(                                                [31m [0m
+[31m [0m   [2m1601 [0m[2m│   │   │   [0mobj, [33m"[0m[33mas_index[0m[33m"[0m, [94mTrue[0m, condition=[96mhasattr[0m(obj, [33m"[0m[33mas_index[0m[33m"[0m)         [31m [0m
+[31m [0m   [2m1602 [0m[2m│   │   [0m):                                                                    [31m [0m
+[31m [0m [31m❱ [0m1603 [2m│   │   │   [0mresult_index, result_data = [1;4;96mself[0m[1;4m.compute_dict_like([0m               [31m [0m
+[31m [0m   [2m1604 [0m[2m│   │   │   │   [0m[1;4mop_name, selected_obj, selection, kwargs[0m                      [31m [0m
+[31m [0m   [2m1605 [0m[2m│   │   │   [0m[1;4m)[0m                                                                 [31m [0m
+[31m [0m   [2m1606 [0m[2m│   │   [0mresult = [96mself[0m.wrap_results_dict_like(selected_obj, result_index, resu [31m [0m
+[31m [0m                                                                                      [31m [0m
+[31m [0m [2m/Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/site-packages/pand[0m [31m [0m
+[31m [0m [2mas/core/[0m[1mapply.py[0m:462 in compute_dict_like                                            [31m [0m
+[31m [0m                                                                                      [31m [0m
+[31m [0m   [2m 459 [0m[2m│   │   [0mobj = [96mself[0m.obj                                                        [31m [0m
+[31m [0m   [2m 460 [0m[2m│   │   [0mis_groupby = [96misinstance[0m(obj, (DataFrameGroupBy, SeriesGroupBy))       [31m [0m
+[31m [0m   [2m 461 [0m[2m│   │   [0mfunc = cast(AggFuncTypeDict, [96mself[0m.func)                               [31m [0m
+[31m [0m [31m❱ [0m 462 [2m│   │   [0mfunc = [1;4;96mself[0m[1;4m.normalize_dictlike_arg(op_name, selected_obj, func)[0m       [31m [0m
+[31m [0m   [2m 463 [0m[2m│   │   [0m                                                                      [31m [0m
+[31m [0m   [2m 464 [0m[2m│   │   [0mis_non_unique_col = (                                                 [31m [0m
+[31m [0m   [2m 465 [0m[2m│   │   │   [0mselected_obj.ndim == [94m2[0m                                            [31m [0m
+[31m [0m                                                                                      [31m [0m
+[31m [0m [2m/Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/site-packages/pand[0m [31m [0m
+[31m [0m [2mas/core/[0m[1mapply.py[0m:663 in normalize_dictlike_arg                                       [31m [0m
+[31m [0m                                                                                      [31m [0m
+[31m [0m   [2m 660 [0m[2m│   │   │   [0m                                                                  [31m [0m
+[31m [0m   [2m 661 [0m[2m│   │   │   [0mcols = Index([96mlist[0m(func.keys())).difference(obj.columns, sort=[94mTrue[0m [31m [0m
+[31m [0m   [2m 662 [0m[2m│   │   │   [0m[94mif[0m [96mlen[0m(cols) > [94m0[0m:                                                 [31m [0m
+[31m [0m [31m❱ [0m 663 [2m│   │   │   │   [0m[1;4;94mraise[0m[1;4m [0m[1;4;96mKeyError[0m[1;4m([0m[1;4;33mf[0m[1;4;33m"[0m[1;4;33mColumn(s) [0m[1;4;33m{[0m[1;4;96mlist[0m[1;4m(cols)[0m[1;4;33m}[0m[1;4;33m do not exist[0m[1;4;33m"[0m[1;4m)[0m        [31m [0m
+[31m [0m   [2m 664 [0m[2m│   │   [0m                                                                      [31m [0m
+[31m [0m   [2m 665 [0m[2m│   │   [0maggregator_types = ([96mlist[0m, [96mtuple[0m, [96mdict[0m)                                [31m [0m
+[31m [0m   [2m 666 [0m                                                                              [31m [0m
+[31m────────────────────────────────────────────────────────────────────────────────────────[0m
+[1;91mKeyError: [0m[32m"Column[0m[32m([0m[32ms[0m[32m)[0m[32m [0m[32m[[0m[32m'is_winter_season'[0m[32m][0m[32m do not exist"[0m
+  Stopping...

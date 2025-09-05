@@ -1,0 +1,12 @@
+# OpenAI API Configuration
+OPENAI_API_KEY=your_openai_api_key_here
+OPENAI_MODEL=gpt-3.5-turbo
+OPENAI_TEMPERATURE=0.0
+
+# AWS Configuration
+AWS_REGION=us-east-1
+AWS_ACCESS_KEY_ID=your_aws_access_key_here
+AWS_SECRET_ACCESS_KEY=your_aws_secret_key_here
+
+# SageMaker Endpoints (comma-separated)
+SAGEMAKER_ENDPOINTS=my-model-endpoint,another-endpoint

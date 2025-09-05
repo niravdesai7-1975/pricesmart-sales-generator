@@ -1,0 +1,260 @@
+{
+  "daily_sales_prediction": {
+    "description": "Predict daily sales for next 7 days",
+    "sample_data": [
+      {
+        "date": "2025-09-04",
+        "store_id": "PS_AntiguoCuscatlan_Pepeto",
+        "units_sold": 82.0,
+        "revenue": 18169.93,
+        "is_promotion": true,
+        "is_weekend": false,
+        "is_holiday_season": false,
+        "day_of_week": "Thursday",
+        "month": 9,
+        "quarter": 3
+      },
+      {
+        "date": "2025-09-04",
+        "store_id": "PS_Guatemala_Zona10",
+        "units_sold": 147.0,
+        "revenue": 44223.16,
+        "is_promotion": true,
+        "is_weekend": false,
+        "is_holiday_season": false,
+        "day_of_week": "Thursday",
+        "month": 9,
+        "quarter": 3
+      },
+      {
+        "date": "2025-09-04",
+        "store_id": "PS_SanMiguel_Norte",
+        "units_sold": 78.0,
+        "revenue": 16259.960000000001,
+        "is_promotion": true,
+        "is_weekend": false,
+        "is_holiday_season": false,
+        "day_of_week": "Thursday",
+        "month": 9,
+        "quarter": 3
+      },
+      {
+        "date": "2025-09-04",
+        "store_id": "PS_SanSalvador_Tutunichapa",
+        "units_sold": 145.0,
+        "revenue": 35958.93,
+        "is_promotion": true,
+        "is_weekend": false,
+        "is_holiday_season": false,
+        "day_of_week": "Thursday",
+        "month": 9,
+        "quarter": 3
+      },
+      {
+        "date": "2025-09-04",
+        "store_id": "PS_SantaAna_Centro",
+        "units_sold": 136.0,
+        "revenue": 36865.13,
+        "is_promotion": true,
+        "is_weekend": false,
+        "is_holiday_season": false,
+        "day_of_week": "Thursday",
+        "month": 9,
+        "quarter": 3
+      },
+      {
+        "date": "2025-09-05",
+        "store_id": "PS_AntiguoCuscatlan_Pepeto",
+        "units_sold": 79.0,
+        "revenue": 17749.94,
+        "is_promotion": true,
+        "is_weekend": false,
+        "is_holiday_season": false,
+        "day_of_week": "Friday",
+        "month": 9,
+        "quarter": 3
+      },
+      {
+        "date": "2025-09-05",
+        "store_id": "PS_Guatemala_Zona10",
+        "units_sold": 156.0,
+        "revenue": 44129.3,
+        "is_promotion": true,
+        "is_weekend": false,
+        "is_holiday_season": false,
+        "day_of_week": "Friday",
+        "month": 9,
+        "quarter": 3
+      },
+      {
+        "date": "2025-09-05",
+        "store_id": "PS_SanMiguel_Norte",
+        "units_sold": 97.0,
+        "revenue": 25160.22,
+        "is_promotion": true,
+        "is_weekend": false,
+        "is_holiday_season": false,
+        "day_of_week": "Friday",
+        "month": 9,
+        "quarter": 3
+      },
+      {
+        "date": "2025-09-05",
+        "store_id": "PS_SanSalvador_Tutunichapa",
+        "units_sold": 129.0,
+        "revenue": 28488.25,
+        "is_promotion": true,
+        "is_weekend": false,
+        "is_holiday_season": false,
+        "day_of_week": "Friday",
+        "month": 9,
+        "quarter": 3
+      },
+      {
+        "date": "2025-09-05",
+        "store_id": "PS_SantaAna_Centro",
+        "units_sold": 110.0,
+        "revenue": 22843.1,
+        "is_promotion": true,
+        "is_weekend": false,
+        "is_holiday_season": false,
+        "day_of_week": "Friday",
+        "month": 9,
+        "quarter": 3
+      }
+    ],
+    "prediction_payload": {
+      "store_id": "PS_SanSalvador_Tutunichapa",
+      "date_range": "next_7_days",
+      "features": [
+        "is_weekend",
+        "is_holiday_season",
+        "is_promotion",
+        "month",
+        "quarter"
+      ]
+    }
+  },
+  "product_performance_prediction": {
+    "description": "Predict product performance metrics",
+    "sample_data": [
+      {
+        "product_id": "Product_01",
+        "product_category": "Electronics",
+        "brand": "BrandA",
+        "total_units": 12339.0,
+        "avg_units": 6.912605042016807,
+        "std_units": 4.34797813860749,
+        "total_revenue": 6262224.0,
+        "avg_revenue": 3508.2487394957984,
+        "std_revenue": 3029.5413324633355,
+        "avg_price": 523.9249019607843
+      },
+      {
+        "product_id": "Product_02",
+        "product_category": "Clothing",
+        "brand": "BrandB",
+        "total_units": 12365.0,
+        "avg_units": 6.962274774774775,
+        "std_units": 4.190967645830727,
+        "total_revenue": 1345723.91,
+        "avg_revenue": 757.7274268018017,
+        "std_revenue": 656.9756866126721,
+        "avg_price": 108.2534403153153
+      },
+      {
+        "product_id": "Product_03",
+        "product_category": "Home",
+        "brand": "BrandC",
+        "total_units": 12205.0,
+        "avg_units": 6.9110985277463195,
+        "std_units": 4.357861735515192,
+        "total_revenue": 3069646.69,
+        "avg_revenue": 1738.1917836919592,
+        "std_revenue": 1567.3394534477443,
+        "avg_price": 255.8142129105323
+      },
+      {
+        "product_id": "Product_04",
+        "product_category": "Sports",
+        "brand": "BrandD",
+        "total_units": 12263.0,
+        "avg_units": 6.955757231990924,
+        "std_units": 4.3508547481824404,
+        "total_revenue": 2969575.45,
+        "avg_revenue": 1684.3876630743052,
+        "std_revenue": 1533.8659345837143,
+        "avg_price": 249.61579693703916
+      },
+      {
+        "product_id": "Product_05",
+        "product_category": "Books",
+        "brand": "BrandE",
+        "total_units": 12249.0,
+        "avg_units": 6.904735062006765,
+        "std_units": 4.112826443788775,
+        "total_revenue": 3125912.04,
+        "avg_revenue": 1762.0699210823,
+        "std_revenue": 1522.1848528071434,
+        "avg_price": 260.09071025930103
+      }
+    ],
+    "prediction_payload": {
+      "product_id": "Product_01",
+      "category": "Electronics",
+      "brand": "BrandA",
+      "features": [
+        "product_category",
+        "brand",
+        "avg_price"
+      ]
+    }
+  },
+  "store_performance_prediction": {
+    "description": "Predict store performance metrics",
+    "sample_data": [
+      {
+        "store_id": "PS_AntiguoCuscatlan_Pepeto",
+        "store_location": "Antiguo Cuscatl\u00e1n, El Salvador",
+        "store_size": "Medium",
+        "total_units": 38855.0,
+        "avg_units": 5.5396350156829195,
+        "std_units": 3.20910763368841,
+        "total_revenue": 9565922.14,
+        "avg_revenue": 1363.8326404334189,
+        "std_revenue": 1493.8334734625173
+      },
+      {
+        "store_id": "PS_Guatemala_Zona10",
+        "store_location": "Guatemala City, Guatemala",
+        "store_size": "Large",
+        "total_units": 55598.0,
+        "avg_units": 7.835118376550169,
+        "std_units": 4.614422475796876,
+        "total_revenue": 13566922.77,
+        "avg_revenue": 1911.9113260992108,
+        "std_revenue": 2173.695127433752
+      },
+      {
+        "store_id": "PS_SanMiguel_Norte",
+        "store_location": "San Miguel, El Salvador",
+        "store_size": "Medium",
+        "total_units": 38628.0,
+        "avg_units": 5.490051165434906,
+        "std_units": 3.255399616644382,
+        "total_revenue": 9452041.92,
+        "avg_revenue": 1343.3828766344513,
+        "std_revenue": 1543.295952171825
+      }
+    ],
+    "prediction_payload": {
+      "store_id": "PS_SanSalvador_Tutunichapa",
+      "location": "San Salvador, El Salvador",
+      "size": "Large",
+      "features": [
+        "store_location",
+        "store_size"
+      ]
+    }
+  }
+}

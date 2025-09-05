@@ -1,0 +1,93 @@
+
+  You can now view your Streamlit app in your browser.
+
+  Local URL: http://localhost:8506
+  Network URL: http://192.168.4.115:8506
+
+  For better performance, install the Watchdog module:
+
+  $ xcode-select --install
+  $ pip install watchdog
+            
+[31m──[0m[31m────────────────────────[0m[31m [0m[1;31mTraceback [0m[1;2;31m(most recent call last)[0m[31m [0m[31m─────────────────────────[0m[31m──[0m
+[31m [0m [2m/Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/site-packages/stre[0m [31m [0m
+[31m [0m [2mamlit/runtime/scriptrunner/[0m[1mexec_code.py[0m:128 in exec_func_with_error_handling         [31m [0m
+[31m [0m                                                                                      [31m [0m
+[31m [0m [2m/Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/site-packages/stre[0m [31m [0m
+[31m [0m [2mamlit/runtime/scriptrunner/[0m[1mscript_runner.py[0m:669 in code_to_exec                      [31m [0m
+[31m [0m                                                                                      [31m [0m
+[31m [0m [2m/Users/niravdesai/sagemaker-endpoint-tool/[0m[1mretail_sales_demo_app.py[0m:933 in <module>   [31m [0m
+[31m [0m                                                                                      [31m [0m
+[31m [0m   [2m930 [0m[2;33m│   [0m[33m"""[0m)                                                                       [31m [0m
+[31m [0m   [2m931 [0m                                                                               [31m [0m
+[31m [0m   [2m932 [0m[94mif[0m [91m__name__[0m == [33m"[0m[33m__main__[0m[33m"[0m:                                                     [31m [0m
+[31m [0m [31m❱ [0m933 [2m│   [0m[1;4mmain()[0m                                                                     [31m [0m
+[31m [0m   [2m934 [0m                                                                               [31m [0m
+[31m [0m                                                                                      [31m [0m
+[31m [0m [2m/Users/niravdesai/sagemaker-endpoint-tool/[0m[1mretail_sales_demo_app.py[0m:273 in main       [31m [0m
+[31m [0m                                                                                      [31m [0m
+[31m [0m   [2m270 [0m[2m│   │   [0mshow_analytics()                                                       [31m [0m
+[31m [0m   [2m271 [0m[2m│   [0m                                                                           [31m [0m
+[31m [0m   [2m272 [0m[2m│   [0m[94mwith[0m tab3:                                                                 [31m [0m
+[31m [0m [31m❱ [0m273 [2m│   │   [0m[1;4mshow_predictions_demo()[0m                                                [31m [0m
+[31m [0m   [2m274 [0m[2m│   [0m                                                                           [31m [0m
+[31m [0m   [2m275 [0m[2m│   [0m[94mwith[0m tab4:                                                                 [31m [0m
+[31m [0m   [2m276 [0m[2m│   │   [0mshow_export_options()                                                  [31m [0m
+[31m [0m                                                                                      [31m [0m
+[31m [0m [2m/Users/niravdesai/sagemaker-endpoint-tool/[0m[1mretail_sales_demo_app.py[0m:562 in            [31m [0m
+[31m [0m show_predictions_demo                                                                [31m [0m
+[31m [0m                                                                                      [31m [0m
+[31m [0m   [2m559 [0m[2m│   [0m                                                                           [31m [0m
+[31m [0m   [2m560 [0m[2m│   [0m[2m# Generate prediction datasets[0m                                             [31m [0m
+[31m [0m   [2m561 [0m[2m│   [0m[94mwith[0m st.spinner([33m"[0m[33mCreating prediction datasets...[0m[33m"[0m):                        [31m [0m
+[31m [0m [31m❱ [0m562 [2m│   │   [0mdatasets = [1;4mcreate_prediction_datasets(df)[0m                              [31m [0m
+[31m [0m   [2m563 [0m[2m│   [0m                                                                           [31m [0m
+[31m [0m   [2m564 [0m[2m│   [0m[2m# Prediction task selection[0m                                                [31m [0m
+[31m [0m   [2m565 [0m[2m│   [0m[94mif[0m [33m'[0m[33mproduct_name[0m[33m'[0m [95min[0m df.columns:  [2m# Campbell's data[0m                        [31m [0m
+[31m [0m                                                                                      [31m [0m
+[31m [0m [2m/Users/niravdesai/sagemaker-endpoint-tool/[0m[1mretail_sales_data.py[0m:170 in                [31m [0m
+[31m [0m create_prediction_datasets                                                           [31m [0m
+[31m [0m                                                                                      [31m [0m
+[31m [0m   [2m167 [0m[2m│   [0mdatasets[[33m'[0m[33mdaily_sales[0m[33m'[0m] = daily_sales                                      [31m [0m
+[31m [0m   [2m168 [0m[2m│   [0m                                                                           [31m [0m
+[31m [0m   [2m169 [0m[2m│   [0m[2m# 2. Product Performance Prediction[0m                                        [31m [0m
+[31m [0m [31m❱ [0m170 [2m│   [0mproduct_performance = [1;4mdf_clean.groupby([[0m[1;4;33m'[0m[1;4;33mproduct_id[0m[1;4;33m'[0m[1;4m, [0m[1;4;33m'[0m[1;4;33mproduct_category[0m[1;4;33m'[0m[1;4m, [0m [31m [0m
+[31m [0m   [2m171 [0m[2m│   │   [0m[33m'[0m[33munits_sold[0m[33m'[0m: [[33m'[0m[33msum[0m[33m'[0m, [33m'[0m[33mmean[0m[33m'[0m, [33m'[0m[33mstd[0m[33m'[0m],                                  [31m [0m
+[31m [0m   [2m172 [0m[2m│   │   [0m[33m'[0m[33mrevenue[0m[33m'[0m: [[33m'[0m[33msum[0m[33m'[0m, [33m'[0m[33mmean[0m[33m'[0m, [33m'[0m[33mstd[0m[33m'[0m],                                     [31m [0m
+[31m [0m   [2m173 [0m[2m│   │   [0m[33m'[0m[33munit_price[0m[33m'[0m: [33m'[0m[33mmean[0m[33m'[0m                                                   [31m [0m
+[31m [0m                                                                                      [31m [0m
+[31m [0m [2m/Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/site-packages/pand[0m [31m [0m
+[31m [0m [2mas/core/[0m[1mframe.py[0m:9190 in groupby                                                     [31m [0m
+[31m [0m                                                                                      [31m [0m
+[31m [0m   [2m 9187 [0m[2m│   │   [0m[94mif[0m level [95mis[0m [94mNone[0m [95mand[0m by [95mis[0m [94mNone[0m:                                     [31m [0m
+[31m [0m   [2m 9188 [0m[2m│   │   │   [0m[94mraise[0m [96mTypeError[0m([33m"[0m[33mYou have to supply one of [0m[33m'[0m[33mby[0m[33m'[0m[33m and [0m[33m'[0m[33mlevel[0m[33m'[0m[33m"[0m)    [31m [0m
+[31m [0m   [2m 9189 [0m[2m│   │   [0m                                                                     [31m [0m
+[31m [0m [31m❱ [0m 9190 [2m│   │   [0m[94mreturn[0m [1;4mDataFrameGroupBy([0m                                             [31m [0m
+[31m [0m   [2m 9191 [0m[2m│   │   │   [0m[1;4mobj=[0m[1;4;96mself[0m[1;4m,[0m                                                        [31m [0m
+[31m [0m   [2m 9192 [0m[2m│   │   │   [0m[1;4mkeys=by,[0m                                                         [31m [0m
+[31m [0m   [2m 9193 [0m[2m│   │   │   [0m[1;4maxis=axis,[0m                                                       [31m [0m
+[31m [0m                                                                                      [31m [0m
+[31m [0m [2m/Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/site-packages/pand[0m [31m [0m
+[31m [0m [2mas/core/groupby/[0m[1mgroupby.py[0m:1330 in __init__                                          [31m [0m
+[31m [0m                                                                                      [31m [0m
+[31m [0m   [2m1327 [0m[2m│   │   [0m[96mself[0m.dropna = dropna                                                  [31m [0m
+[31m [0m   [2m1328 [0m[2m│   │   [0m                                                                      [31m [0m
+[31m [0m   [2m1329 [0m[2m│   │   [0m[94mif[0m grouper [95mis[0m [94mNone[0m:                                                   [31m [0m
+[31m [0m [31m❱ [0m1330 [2m│   │   │   [0mgrouper, exclusions, obj = [1;4mget_grouper([0m                           [31m [0m
+[31m [0m   [2m1331 [0m[2m│   │   │   │   [0m[1;4mobj,[0m                                                          [31m [0m
+[31m [0m   [2m1332 [0m[2m│   │   │   │   [0m[1;4mkeys,[0m                                                         [31m [0m
+[31m [0m   [2m1333 [0m[2m│   │   │   │   [0m[1;4maxis=axis,[0m                                                    [31m [0m
+[31m [0m                                                                                      [31m [0m
+[31m [0m [2m/Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/site-packages/pand[0m [31m [0m
+[31m [0m [2mas/core/groupby/[0m[1mgrouper.py[0m:1043 in get_grouper                                       [31m [0m
+[31m [0m                                                                                      [31m [0m
+[31m [0m   [2m1040 [0m[2m│   │   │   [0m[94melif[0m obj._is_level_reference(gpr, axis=axis):                     [31m [0m
+[31m [0m   [2m1041 [0m[2m│   │   │   │   [0min_axis, level, gpr = [94mFalse[0m, gpr, [94mNone[0m                        [31m [0m
+[31m [0m   [2m1042 [0m[2m│   │   │   [0m[94melse[0m:                                                             [31m [0m
+[31m [0m [31m❱ [0m1043 [2m│   │   │   │   [0m[1;4;94mraise[0m[1;4m [0m[1;4;96mKeyError[0m[1;4m(gpr)[0m                                           [31m [0m
+[31m [0m   [2m1044 [0m[2m│   │   [0m[94melif[0m [96misinstance[0m(gpr, Grouper) [95mand[0m gpr.key [95mis[0m [95mnot[0m [94mNone[0m:                [31m [0m
+[31m [0m   [2m1045 [0m[2m│   │   │   [0m[2m# Add key to exclusions[0m                                           [31m [0m
+[31m [0m   [2m1046 [0m[2m│   │   │   [0mexclusions.add(gpr.key)                                           [31m [0m
+[31m────────────────────────────────────────────────────────────────────────────────────────[0m
+[1;91mKeyError: [0m[32m'product_id'[0m
+  Stopping...

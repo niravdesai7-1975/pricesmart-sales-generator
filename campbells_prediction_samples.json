@@ -1,0 +1,283 @@
+{
+  "daily_sales_prediction": {
+    "description": "Predict daily sales for Campbell's products for next 7 days",
+    "sample_data": [
+      {
+        "date": "2025-09-04",
+        "store_id": "Store_1",
+        "units_sold": 54.0,
+        "revenue": 140.15,
+        "is_promotion": true,
+        "is_weekend": false,
+        "is_holiday_season": false,
+        "is_winter_season": false,
+        "day_of_week": "Thursday",
+        "month": 9,
+        "quarter": 3
+      },
+      {
+        "date": "2025-09-04",
+        "store_id": "Store_2",
+        "units_sold": 90.0,
+        "revenue": 235.19,
+        "is_promotion": true,
+        "is_weekend": false,
+        "is_holiday_season": false,
+        "is_winter_season": false,
+        "day_of_week": "Thursday",
+        "month": 9,
+        "quarter": 3
+      },
+      {
+        "date": "2025-09-04",
+        "store_id": "Store_3",
+        "units_sold": 154.0,
+        "revenue": 397.23,
+        "is_promotion": true,
+        "is_weekend": false,
+        "is_holiday_season": false,
+        "is_winter_season": false,
+        "day_of_week": "Thursday",
+        "month": 9,
+        "quarter": 3
+      },
+      {
+        "date": "2025-09-04",
+        "store_id": "Store_4",
+        "units_sold": 70.0,
+        "revenue": 176.44,
+        "is_promotion": true,
+        "is_weekend": false,
+        "is_holiday_season": false,
+        "is_winter_season": false,
+        "day_of_week": "Thursday",
+        "month": 9,
+        "quarter": 3
+      },
+      {
+        "date": "2025-09-04",
+        "store_id": "Store_5",
+        "units_sold": 61.0,
+        "revenue": 158.54,
+        "is_promotion": true,
+        "is_weekend": false,
+        "is_holiday_season": false,
+        "is_winter_season": false,
+        "day_of_week": "Thursday",
+        "month": 9,
+        "quarter": 3
+      },
+      {
+        "date": "2025-09-05",
+        "store_id": "Store_1",
+        "units_sold": 49.0,
+        "revenue": 133.79,
+        "is_promotion": true,
+        "is_weekend": false,
+        "is_holiday_season": false,
+        "is_winter_season": false,
+        "day_of_week": "Friday",
+        "month": 9,
+        "quarter": 3
+      },
+      {
+        "date": "2025-09-05",
+        "store_id": "Store_2",
+        "units_sold": 74.0,
+        "revenue": 194.83,
+        "is_promotion": true,
+        "is_weekend": false,
+        "is_holiday_season": false,
+        "is_winter_season": false,
+        "day_of_week": "Friday",
+        "month": 9,
+        "quarter": 3
+      },
+      {
+        "date": "2025-09-05",
+        "store_id": "Store_3",
+        "units_sold": 129.0,
+        "revenue": 359.46999999999997,
+        "is_promotion": true,
+        "is_weekend": false,
+        "is_holiday_season": false,
+        "is_winter_season": false,
+        "day_of_week": "Friday",
+        "month": 9,
+        "quarter": 3
+      },
+      {
+        "date": "2025-09-05",
+        "store_id": "Store_4",
+        "units_sold": 87.0,
+        "revenue": 223.91,
+        "is_promotion": true,
+        "is_weekend": false,
+        "is_holiday_season": false,
+        "is_winter_season": false,
+        "day_of_week": "Friday",
+        "month": 9,
+        "quarter": 3
+      },
+      {
+        "date": "2025-09-05",
+        "store_id": "Store_5",
+        "units_sold": 57.0,
+        "revenue": 158.53,
+        "is_promotion": false,
+        "is_weekend": false,
+        "is_holiday_season": false,
+        "is_winter_season": false,
+        "day_of_week": "Friday",
+        "month": 9,
+        "quarter": 3
+      }
+    ],
+    "prediction_payload": {
+      "store_id": "Store_1",
+      "date_range": "next_7_days",
+      "features": [
+        "is_weekend",
+        "is_holiday_season",
+        "is_winter_season",
+        "is_promotion",
+        "month",
+        "quarter"
+      ]
+    }
+  },
+  "product_performance_prediction": {
+    "description": "Predict Campbell's product performance metrics",
+    "sample_data": [
+      {
+        "product_id": "CAMP001",
+        "product_name": "Campbell's Chicken Noodle Soup",
+        "product_category": "Soups",
+        "brand": "Campbell's",
+        "total_units": 7266.0,
+        "avg_units": 4.507444168734492,
+        "std_units": 4.22099851610762,
+        "total_revenue": 14122.49,
+        "avg_revenue": 8.760849875930521,
+        "std_revenue": 8.237837621314945,
+        "avg_price": 1.99,
+        "promotion_rate": 0.13399503722084366
+      },
+      {
+        "product_id": "CAMP002",
+        "product_name": "Campbell's Tomato Soup",
+        "product_category": "Soups",
+        "brand": "Campbell's",
+        "total_units": 7094.0,
+        "avg_units": 4.4448621553884715,
+        "std_units": 3.9798983832331127,
+        "total_revenue": 12351.67,
+        "avg_revenue": 7.739141604010025,
+        "std_revenue": 6.983576996349964,
+        "avg_price": 1.79,
+        "promotion_rate": 0.15538847117794485
+      },
+      {
+        "product_id": "CAMP003",
+        "product_name": "Campbell's Cream of Mushroom Soup",
+        "product_category": "Soups",
+        "brand": "Campbell's",
+        "total_units": 7206.0,
+        "avg_units": 4.5009369144284825,
+        "std_units": 4.331732375348542,
+        "total_revenue": 13264.58,
+        "avg_revenue": 8.285184259837601,
+        "std_revenue": 8.062874370015441,
+        "avg_price": 1.89,
+        "promotion_rate": 0.15490318550905685
+      },
+      {
+        "product_id": "CAMP004",
+        "product_name": "Campbell's Vegetable Soup",
+        "product_category": "Soups",
+        "brand": "Campbell's",
+        "total_units": 7174.0,
+        "avg_units": 4.48936170212766,
+        "std_units": 4.236091400098838,
+        "total_revenue": 13955.76,
+        "avg_revenue": 8.733266583229037,
+        "std_revenue": 8.293735387646366,
+        "avg_price": 1.99,
+        "promotion_rate": 0.14330413016270338
+      },
+      {
+        "product_id": "CAMP005",
+        "product_name": "Campbell's Beef Broth",
+        "product_category": "Soups",
+        "brand": "Campbell's",
+        "total_units": 7191.0,
+        "avg_units": 4.494375,
+        "std_units": 4.205177827360552,
+        "total_revenue": 17443.3,
+        "avg_revenue": 10.9020625,
+        "std_revenue": 10.25930041592671,
+        "avg_price": 2.49,
+        "promotion_rate": 0.148125
+      }
+    ],
+    "prediction_payload": {
+      "product_id": "CAMP001",
+      "product_name": "Campbell's Chicken Noodle Soup",
+      "category": "Soups",
+      "brand": "Campbell's",
+      "features": [
+        "product_category",
+        "brand",
+        "avg_price",
+        "promotion_rate"
+      ]
+    }
+  },
+  "seasonal_prediction": {
+    "description": "Predict seasonal sales patterns for Campbell's products",
+    "sample_data": [
+      {
+        "product_category": "Beverages",
+        "total_units": 16953.0,
+        "avg_units": 3.4882716049382716,
+        "std_units": 2.376149389078525,
+        "total_revenue": 65872.18000000001,
+        "avg_revenue": 13.553946502057615,
+        "std_revenue": 9.284099633821294,
+        "avg_price": 3.99,
+        "promotion_rate": 0.14238683127572016
+      },
+      {
+        "product_category": "Broths",
+        "total_units": 21236.0,
+        "avg_units": 4.456663168940189,
+        "std_units": 4.019377417535988,
+        "total_revenue": 57103.54,
+        "avg_revenue": 11.983953830010494,
+        "std_revenue": 10.911698596914587,
+        "avg_price": 2.756673662119622,
+        "promotion_rate": 0.14564533053515216
+      },
+      {
+        "product_category": "Chunky Soups",
+        "total_units": 27736.0,
+        "avg_units": 4.339852918166171,
+        "std_units": 3.969126539551333,
+        "total_revenue": 87496.02,
+        "avg_revenue": 13.690505398216242,
+        "std_revenue": 12.675892525162807,
+        "avg_price": 3.2405554686277576,
+        "promotion_rate": 0.15928649663589423
+      }
+    ],
+    "prediction_payload": {
+      "category": "Soups",
+      "season": "winter",
+      "features": [
+        "is_soup_season",
+        "month",
+        "is_holiday_season"
+      ]
+    }
+  }
+}
